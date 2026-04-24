@@ -1,0 +1,51 @@
+{
+  "classic": {
+    "message": "success",
+    "iterations": 6,
+    "final_func": 2.1692702206688136e-09
+  },
+  "steihaug": {
+    "message": "success",
+    "iterations": 9,
+    "final_func": 4.898962448105204e-09,
+    "negative_curvature_steps": 5,
+    "radius_last": 2.0,
+    "rho_last": null
+  },
+  "ml_lambda_zero": [
+    {
+      "dataset": "bodyfat",
+      "full_shape": [
+        252,
+        14
+      ],
+      "used_shape": [
+        252,
+        14
+      ],
+      "message": "success",
+      "iterations": 7,
+      "elapsed": 0.0012143330004619202,
+      "final_grad_norm": 0.0009860969991536742,
+      "accepted_share": 0.875,
+      "negative_curvature_steps": 0
+    },
+    {
+      "dataset": "a9a",
+      "full_shape": [
+        32561,
+        123
+      ],
+      "used_shape": [
+        4500,
+        123
+      ],
+      "message": "success",
+      "iterations": 6,
+      "elapsed": 0.005097083001601277,
+      "final_grad_norm": 0.004307256156918961,
+      "accepted_share": 0.8571428571428571,
+      "negative_curvature_steps": 0
+    }
+  ]
+}

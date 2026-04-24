@@ -1,0 +1,50 @@
+{
+  "abalone": {
+    "task": "regression",
+    "full_shape": [
+      4177,
+      8
+    ],
+    "used_shape": [
+      1800,
+      8
+    ],
+    "density": 0.9590972222222223
+  },
+  "bodyfat": {
+    "task": "regression",
+    "full_shape": [
+      252,
+      14
+    ],
+    "used_shape": [
+      252,
+      14
+    ],
+    "density": 1.0
+  },
+  "a9a": {
+    "task": "classification",
+    "full_shape": [
+      32561,
+      123
+    ],
+    "used_shape": [
+      4500,
+      123
+    ],
+    "density": 0.11274616079494128
+  },
+  "gisette": {
+    "task": "classification",
+    "full_shape": [
+      6000,
+      5000
+    ],
+    "used_shape": [
+      700,
+      5000
+    ],
+    "density": 0.991
+  }
+}

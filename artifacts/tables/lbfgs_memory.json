@@ -1,0 +1,55 @@
+{
+  "dataset": "a9a",
+  "full_shape": [
+    32561,
+    123
+  ],
+  "used_shape": [
+    4500,
+    123
+  ],
+  "summary": [
+    {
+      "memory": 0,
+      "iterations": 80,
+      "elapsed": 0.042158624999501626,
+      "message": "iterations_exceeded",
+      "final_grad_norm": 0.060755072858055675
+    },
+    {
+      "memory": 1,
+      "iterations": 64,
+      "elapsed": 0.02911987500010582,
+      "message": "success",
+      "final_grad_norm": 0.001683637185128753
+    },
+    {
+      "memory": 5,
+      "iterations": 56,
+      "elapsed": 0.02356695900016348,
+      "message": "success",
+      "final_grad_norm": 0.0027858670206821557
+    },
+    {
+      "memory": 10,
+      "iterations": 32,
+      "elapsed": 0.014504291000775993,
+      "message": "success",
+      "final_grad_norm": 0.0033560097935484154
+    },
+    {
+      "memory": 50,
+      "iterations": 27,
+      "elapsed": 0.012369915999443037,
+      "message": "success",
+      "final_grad_norm": 0.003402545460913821
+    },
+    {
+      "memory": 100,
+      "iterations": 27,
+      "elapsed": 0.012061250001352164,
+      "message": "success",
+      "final_grad_norm": 0.003402545460913821
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "n": 50,
+    "kappa": 1,
+    "cg_iterations": 1,
+    "gd_iterations": 1,
+    "cg_message": "success",
+    "gd_message": "success"
+  },
+  {
+    "n": 50,
+    "kappa": 10,
+    "cg_iterations": 18,
+    "gd_iterations": 24,
+    "cg_message": "success",
+    "gd_message": "success"
+  },
+  {
+    "n": 50,
+    "kappa": 100,
+    "cg_iterations": 32,
+    "gd_iterations": 297,
+    "cg_message": "success",
+    "gd_message": "success"
+  },
+  {
+    "n": 50,
+    "kappa": 1000,
+    "cg_iterations": 39,
+    "gd_iterations": 2281,
+    "cg_message": "success",
+    "gd_message": "success"
+  },
+  {
+    "n": 50,
+    "kappa": 10000,
+    "cg_iterations": 40,
+    "gd_iterations": 2500,
+    "cg_message": "success",
+    "gd_message": "iterations_exceeded"
+  },
+  {
+    "n": 150,
+    "kappa": 1,
+    "cg_iterations": 1,
+    "gd_iterations": 1,
+    "cg_message": "success",
+    "gd_message": "success"
+  },
+  {
+    "n": 150,
+    "kappa": 10,
+    "cg_iterations": 22,
+    "gd_iterations": 24,
+    "cg_message": "success",
+    "gd_message": "success"
+  },
+  {
+    "n": 150,
+    "kappa": 100,
+    "cg_iterations": 46,
+    "gd_iterations": 245,
+    "cg_message": "success",
+    "gd_message": "success"
+  },
+  {
+    "n": 150,
+    "kappa": 1000,
+    "cg_iterations": 92,
+    "gd_iterations": 1917,
+    "cg_message": "success",
+    "gd_message": "success"
+  },
+  {
+    "n": 150,
+    "kappa": 10000,
+    "cg_iterations": 59,
+    "gd_iterations": 2500,
+    "cg_message": "success",
+    "gd_message": "iterations_exceeded"
+  },
+  {
+    "n": 400,
+    "kappa": 1,
+    "cg_iterations": 1,
+    "gd_iterations": 1,
+    "cg_message": "success",
+    "gd_message": "success"
+  },
+  {
+    "n": 400,
+    "kappa": 10,
+    "cg_iterations": 22,
+    "gd_iterations": 25,
+    "cg_message": "success",
+    "gd_message": "success"
+  },
+  {
+    "n": 400,
+    "kappa": 100,
+    "cg_iterations": 56,
+    "gd_iterations": 154,
+    "cg_message": "success",
+    "gd_message": "success"
+  },
+  {
+    "n": 400,
+    "kappa": 1000,
+    "cg_iterations": 104,
+    "gd_iterations": 2183,
+    "cg_message": "success",
+    "gd_message": "success"
+  },
+  {
+    "n": 400,
+    "kappa": 10000,
+    "cg_iterations": 117,
+    "gd_iterations": 2500,
+    "cg_message": "success",
+    "gd_message": "iterations_exceeded"
+  }
+]

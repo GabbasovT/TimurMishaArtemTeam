@@ -1,0 +1,191 @@
+{
+  "abalone": {
+    "full_shape": [
+      4177,
+      8
+    ],
+    "used_shape": [
+      1800,
+      8
+    ],
+    "rows": [
+      {
+        "method": "GD",
+        "iterations": 100,
+        "elapsed": 0.031237791999956244,
+        "message": "iterations_exceeded",
+        "final_func": 0.19546708544500302,
+        "final_grad_norm": 0.18059529290544785,
+        "inner_mean": 0.0
+      },
+      {
+        "method": "NCG",
+        "iterations": 80,
+        "elapsed": 0.02277654200042889,
+        "message": "iterations_exceeded",
+        "final_func": 0.18069326415079767,
+        "final_grad_norm": 0.03259096000815815,
+        "inner_mean": 0.0
+      },
+      {
+        "method": "L-BFGS",
+        "iterations": 51,
+        "elapsed": 0.011558250000234693,
+        "message": "success",
+        "final_func": 0.17948093270690046,
+        "final_grad_norm": 0.0011938809638120107,
+        "inner_mean": 0.0
+      },
+      {
+        "method": "HFN",
+        "iterations": 5,
+        "elapsed": 0.00243445799969777,
+        "message": "success",
+        "final_func": 0.17941516813337932,
+        "final_grad_norm": 0.00020967811341273692,
+        "inner_mean": 3.8333333333333335
+      },
+      {
+        "method": "ST",
+        "iterations": 7,
+        "elapsed": 0.0021760409999842523,
+        "message": "success",
+        "final_func": 0.17941332230842044,
+        "final_grad_norm": 6.673764892897762e-05,
+        "inner_mean": 3.375
+      },
+      {
+        "method": "Full Newton",
+        "iterations": 4,
+        "elapsed": 0.002638165999087505,
+        "message": "success",
+        "final_func": 0.17941321784183561,
+        "final_grad_norm": 0.00025481546560817455,
+        "inner_mean": 0.0
+      }
+    ]
+  },
+  "a9a": {
+    "full_shape": [
+      32561,
+      123
+    ],
+    "used_shape": [
+      4500,
+      123
+    ],
+    "rows": [
+      {
+        "method": "GD",
+        "iterations": 100,
+        "elapsed": 0.051664458000232116,
+        "message": "iterations_exceeded",
+        "final_func": 0.526214763302709,
+        "final_grad_norm": 0.04662998801930446,
+        "inner_mean": 0.0
+      },
+      {
+        "method": "NCG",
+        "iterations": 46,
+        "elapsed": 0.021913374999712687,
+        "message": "success",
+        "final_func": 0.5205147420298116,
+        "final_grad_norm": 0.004315337386333837,
+        "inner_mean": 0.0
+      },
+      {
+        "method": "L-BFGS",
+        "iterations": 32,
+        "elapsed": 0.01392929099893081,
+        "message": "success",
+        "final_func": 0.5199218964976843,
+        "final_grad_norm": 0.0033560097935484154,
+        "inner_mean": 0.0
+      },
+      {
+        "method": "HFN",
+        "iterations": 6,
+        "elapsed": 0.006446042001698515,
+        "message": "success",
+        "final_func": 0.5201341262440138,
+        "final_grad_norm": 0.0036655900797612946,
+        "inner_mean": 4.0
+      },
+      {
+        "method": "ST",
+        "iterations": 6,
+        "elapsed": 0.005126166999616544,
+        "message": "success",
+        "final_func": 0.5201104440242555,
+        "final_grad_norm": 0.0041679807609712,
+        "inner_mean": 4.428571428571429
+      },
+      {
+        "method": "Full Newton",
+        "iterations": 5,
+        "elapsed": 0.010022874999776832,
+        "message": "success",
+        "final_func": 0.5200155034588885,
+        "final_grad_norm": 0.0019362044965305302,
+        "inner_mean": 0.0
+      }
+    ]
+  },
+  "gisette": {
+    "full_shape": [
+      6000,
+      5000
+    ],
+    "used_shape": [
+      700,
+      5000
+    ],
+    "rows": [
+      {
+        "method": "GD",
+        "iterations": 100,
+        "elapsed": 10.066722833000313,
+        "message": "iterations_exceeded",
+        "final_func": 0.8588477767760564,
+        "final_grad_norm": 6.366309262824435,
+        "inner_mean": 0.0
+      },
+      {
+        "method": "NCG",
+        "iterations": 80,
+        "elapsed": 7.305070541999157,
+        "message": "iterations_exceeded",
+        "final_func": 0.050685865325156745,
+        "final_grad_norm": 0.24785831309382486,
+        "inner_mean": 0.0
+      },
+      {
+        "method": "L-BFGS",
+        "iterations": 46,
+        "elapsed": 1.1010065419995954,
+        "message": "success",
+        "final_func": 0.003955240291087875,
+        "final_grad_norm": 0.0073886757751862615,
+        "inner_mean": 0.0
+      },
+      {
+        "method": "HFN",
+        "iterations": 21,
+        "elapsed": 1.2852062500005559,
+        "message": "success",
+        "final_func": 0.005425129310363901,
+        "final_grad_norm": 0.022995977119443494,
+        "inner_mean": 3.772727272727273
+      },
+      {
+        "method": "ST",
+        "iterations": 9,
+        "elapsed": 0.298817875000168,
+        "message": "success",
+        "final_func": 0.004396773611187097,
+        "final_grad_norm": 0.01525043818468978,
+        "inner_mean": 2.3
+      }
+    ]
+  }
+}

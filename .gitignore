@@ -206,6 +206,12 @@ tempCodeRunnerFile.py
 # Ruff stuff:
 .ruff_cache/
 
+# Local generated caches
+artifacts/mplconfig/
+presentation/layout/
+presentation/node_modules/
+presentation/artifact-build-manifest.json
+
 # PyPI configuration file
 .pypirc
 

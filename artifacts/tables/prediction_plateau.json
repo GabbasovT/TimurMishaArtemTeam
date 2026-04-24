@@ -1,0 +1,7 @@
+{
+  "dataset": "a9a",
+  "test_accuracy_final": 0.8433333333333334,
+  "plateau_iteration": 6,
+  "plateau_grad_norm": 0.21733944864252194,
+  "useless_time_share_estimate": 0.922077922077922
+}
